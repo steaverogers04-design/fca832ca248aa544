@@ -1,0 +1,8 @@
+Video URL:
+https://steaverogers04-design.github.io/player/?list=https://raw.githubusercontent.com/steaverogers04-design/fca832ca248aa544/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://steaverogers04-design.github.io/player/?list=https://raw.githubusercontent.com/steaverogers04-design/fca832ca248aa544/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/Gv35CNs0/Toonworld4all-Pokemon-S18-E09-Thawing-an-icy-panic-720p-HD-JIO-WEB-DL-Multi-Audio-thumbnail.jpg
